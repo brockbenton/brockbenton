@@ -1,5 +1,7 @@
-## What's up! 👋
+## what's up! 🦆
 
-My name is Brock, a Computer Science and Economics student at the University of Colorado Boulder that is passionate about onchain applications, financial technology, and economic advancement. I am incoming @ Base, previously @ Gemini. 
+my name is Brock, a comp sci + econ student at the University of Colorado Boulder. i'm passionate about onchain applications, financial technology, and economic advancement. 
 
-📫 Reach out to me: [brockbentons@gmail.com](mailto:brockbentons@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brockbenton/)
+i am incoming on the Base team @ Coinbase, previously on the onchain team @ Gemini. currently head of strategy @ Boulder Fintech
+
+🧵 reach out to me: [brockbentons@gmail.com](mailto:brockbentons@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brockbenton/)
